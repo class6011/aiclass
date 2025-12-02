@@ -1,0 +1,5 @@
+data types
+a = 2 # interger 
+b = 2.5 # floating 
+c = 3.5j # complex = combination of number and string 
+d = "Alain2345#"  # string 
